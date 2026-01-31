@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Perpustakaan Ali</string>
+
+    <string name="title_login">Selamat Datang</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Masuk</string>
+    <string name="login_failed">Username atau Password salah!</string>
+
+    <string name="title_list_buku">Daftar Koleksi Buku</string>
+    <string name="no_data_buku">Belum ada data buku.</string>
+
+    <string name="title_anggota">Daftar Anggota</string>
+    <string name="hint_nama_anggota">Nama Lengkap</string>
+    <string name="hint_nim">NIM</string>
+
+    <string name="save_success">Data berhasil disimpan</string>
+    <string name="delete_confirm">Apakah Anda yakin ingin menghapus data ini?</string>
+</resources>
